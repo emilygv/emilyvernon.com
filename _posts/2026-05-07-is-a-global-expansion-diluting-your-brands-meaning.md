@@ -1,15 +1,15 @@
 ---
 category: Newsletter
-# image: "/assets/newsletter/2026-04-09/map.png"
-description: When behaviour does not match intent, teams question everything. In practice, belief is rarely the issue. The issue is which force was strongest in that moment.
+# image: "/assets/newsletter/2026-05-07/map.png"
+description: Many brands operating in the physical world mistake "being there" for "meaning something." We need to think about these experiences as a system.
 further_reading:
-    - Demystifying Personalisation in Customer Experience
-    - What is your Empathy Report Card?
-    - Customer Persona Fundamentals
+    - Cultivating an Innovative Brand Image
+    - Difference Between Creative and Brand Strategy
+    - What Does Heritage Mean?
 ---
 
-![](/assets/newsletter/2026-04-09/map.png)
-*There are direct flights from Delhi to Rome, so here we are*
+![](/assets/newsletter/2026-05-07/map.png)
+*Exploring the northern lakes of Italy with family*
 
 As we’ve travelled from Argentina to India, across large countries and remote islands, one pattern has shown up consistently: the so-called "say-do gap", where people say one thing and do another.
 
@@ -21,8 +21,8 @@ That framing is misleading. This is not a flaw in human behaviour, but a feature
 
 During our sailing and travelling, we've meet a wide range of people. Most have good intentions, or so I believe, and everyone has a version of themselves they aspire to be.
 
-![](/assets/newsletter/2026-04-09/boat.png)
-*Drivers meant well, but we were often overcharged.*
+![](/assets/newsletter/2026-05-07/boat.jgp)
+*Verona is one of many cities that shaped how I see Italy.*
 
 Understanding these aspirations, most organisations overinvest in “Identity”. They focus on shaping what people say they want through brand building, positioning and storytelling.
 
@@ -38,8 +38,8 @@ The more useful question is not why people act differently from what they say, b
 
 The Decision Forces Framework is a way to understand how decisions resolve in real environments. It reframes the say-do gap as the outcome of competing forces at the moment of choice.
 
-![](/assets/newsletter/2026-04-09/framework.png)
-*Decision Forces Framework*
+![](/assets/newsletter/2026-05-07/framework.png)
+*Compound Meaning Scorecard*
 
 Most efforts focus on shaping intent, but that is not where decisions are made. Decisions happen in context. They are shaped by time pressure, comparison systems, habits and constraints.
 
