@@ -21,7 +21,7 @@ Many brands operating in the physical world mistake "being there" for "meaning s
 
 Global brands are often experienced over time and across different locations. A customer's physical interaction with Apple, as an example, could start in LA, but continue to Milan, Paris and even Singapore.
 
-![](/assets/newsletter/2026-05-07/boat.jgp)
+![](/assets/newsletter/2026-05-07/boat.jpg)
 *Verona is one of many cities that shaped how I see Italy.*
 
 It's much like my impression of northern Italy, which was not from one street, city or museum. It's a compound narrative, evolving with every place, excursion, meal and interaction.
