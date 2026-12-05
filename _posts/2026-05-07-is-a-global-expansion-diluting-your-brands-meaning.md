@@ -11,53 +11,49 @@ further_reading:
 ![](/assets/newsletter/2026-05-07/map.png)
 *Exploring the northern lakes of Italy with family*
 
-As we’ve travelled from Argentina to India, across large countries and remote islands, one pattern has shown up consistently: the so-called "say-do gap", where people say one thing and do another.
+As mentioned in the previous edition, I’ve ended up in Rome by way of Delhi because of a convenient flight route. What I didn’t expect was how quickly it reframed how I think about brands in the physical world.
 
-It cuts across cultures, backgrounds and contexts. In our industry, this is framed as a problem. A failure of honesty or follow-through, something to fix with better messaging or more persuasion.
+Walking through the streets of Italy reminded me that while digital is a transactional convenience, physical space is an experiential anchor. One that creates meaning through repetition, sequence and return.
 
-That framing is misleading. This is not a flaw in human behaviour, but a feature. If we want to help people act in line with their intentions, we need to understand what is happening when decisions are made.
+Many brands operating in the physical world mistake "being there" for "meaning something." We need to think about these experiences as a system that adds up to a singular, inevitable brand impression.
 
 ## Let's jump into it
 
-During our sailing and travelling, we've meet a wide range of people. Most have good intentions, or so I believe, and everyone has a version of themselves they aspire to be.
+Global brands are often experienced over time and across different locations. A customer's physical interaction with Apple, as an example, could start in LA, but continue to Milan, Paris and even Singapore.
 
 ![](/assets/newsletter/2026-05-07/boat.jgp)
 *Verona is one of many cities that shaped how I see Italy.*
 
-Understanding these aspirations, most organisations overinvest in “Identity”. They focus on shaping what people say they want through brand building, positioning and storytelling.
+It's much like my impression of northern Italy, which was not from one street, city or museum. It's a compound narrative, evolving with every place, excursion, meal and interaction.
 
-But human intentions do not reliably translate into action. Real life intervenes, and context reshapes priorities.
+Brands, however, tend to think differently. Experiences are often refreshed, redesigned or optimised. In doing so, they unintentionally reset meaning rather than allowing it to build. 
 
-In consumer products, this dynamic is constant. People say they want more sustainable options, healthier ingredients and better choices. But then the moment of decision arrives and behaviour shifts.
-
-This is not because the intention disappeared, but because something else took priority at that moment. This is where frustration builds and brand teams often feel misled. 
-
-The more useful question is not why people act differently from what they say, but what affects the decision in the moment.
+The issue is not that brands lack physical presence. It is that they often lack a clear point of view on how that presence should develop.
 
 ## A helpful resource
 
-The Decision Forces Framework is a way to understand how decisions resolve in real environments. It reframes the say-do gap as the outcome of competing forces at the moment of choice.
+Physical spaces create meaning through accumulation. The role of a brand is not to design individual experiences, but to design how those experiences connect and build over time and places.
+
+A practical way to assess this is to look at two variables: consistency and accumulation.
 
 ![](/assets/newsletter/2026-05-07/framework.png)
 *Compound Meaning Scorecard*
 
-Most efforts focus on shaping intent, but that is not where decisions are made. Decisions happen in context. They are shaped by time pressure, comparison systems, habits and constraints.
+The most effective physical spaces combine both consistency and accumulation. They are recognisable across visits and locations, and each interaction reinforces the last. 
 
-When behaviour does not match intent, however, teams question the consumer, research or proposition. In practice, belief is rarely the issue. The issue is which force was strongest in that moment.
+This reframes the challenge. The question is no longer whether an experience is well designed in isolation, but whether it contributes to a system that becomes more meaningful with repeated exposure.
 
 Five questions to get started:
 
-1. What do people say they want to do?
-2. What do they actually choose?
-3. What is getting in the way?
-4. How do we make the right choice the easy one?
-5. What is one thing we could improve knowing this?
+1. Does your consistency feel distinctive, or just generic?
+2. Would two of your locations feel connected, or like separate brands?
+3. When you redesign a location, do you build on what exists, or start from scratch?
+4. Do customers have a clear reason to come back, beyond convenience?
+5. Is there one thing that is identical in every location?
 
-The organisations that apply this well stop asking why consumers fail to follow through, or why there is a say-do gap. They focus instead on reshaping the conditions where decisions are made.
+Without consistency, nothing connects. Without accumulation, nothing builds. The goal for a brand is not simply to deliver a good experience, but to ensure that each experience strengthens what came before it.
 
-When friction is reduced and context is designed with intent, Identity has a chance to show up in behaviour.
-
-## Our decisions are shaped by forces, not intent or identity alone
+## A brand is not built in a single place, but is built across many, over time
 
 ## And there's more
 
