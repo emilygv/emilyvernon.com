@@ -3,57 +3,57 @@ category: Newsletter
 # image: "/assets/newsletter/2026-06-04/map.png"
 description: Many brands operating in the physical world mistake "being there" for "meaning something." We need to think about these experiences as a system.
 further_reading:
-    - Cultivating an Innovative Brand Image
-    - Difference Between Creative and Brand Strategy
-    - What Does Heritage Mean?
+    - Better Creative Briefs Through Empathy
+    - Seaworthiness Before Sophistication
+    - Brand Branches
 ---
 
 ![](/assets/newsletter/2026-06-04/map.png)
-*Exploring the northern lakes of Italy with family*
+*Waiting longer than planned for visa processing in Frankfurt*
 
-As mentioned in the previous edition, I’ve ended up in Rome by way of Delhi because of a convenient flight route. What I didn’t expect was how quickly it reframed how I think about brands in the physical world.
+When you're sailing, the weather, seasonality and crew capabilities shape your passage planning. But no matter how experienced you are, you cannot predict every condition ahead.
 
-Walking through the streets of Italy reminded me that while digital is a transactional convenience, physical space is an experiential anchor. One that creates meaning through repetition, sequence and return.
+In the Pacific, as an example, we aimed for one island yet ended up in another. Weather and current shifts can change your plans, but before responding to any of these, you still need an initial heading.
 
-Many brands operating in the physical world mistake "being there" for "meaning something." We need to think about these experiences as a system that adds up to a singular, inevitable brand impression.
+Businesses often try to build a complete map before establishing a direction. In stable environments that may work, but in uncertain or rapidly evolving markets, it often creates unnecessary friction.
 
 ## Let's jump into it
 
-Global brands are often experienced over time and across different locations. A customer's physical interaction with Apple, as an example, could start in LA, but continue to Milan, Paris and even Singapore.
+In complex industries, strategic planning often turns into organizational drag. This is especially true in legacy sectors layered with operational complexity, institutional language and fragmented systems. 
 
 ![](/assets/newsletter/2026-06-04/boat.jpg)
-*Verona is one of many cities that shaped how I see Italy.*
+*Well, we didn't plan to be in the middle of a sailing race.*
 
-It's much like my impression of northern Italy, which was not from one street, city or museum. It's a compound narrative, evolving with every place, excursion, meal and interaction.
+The instinct is to slow down, analyse every variable and build a comprehensive strategy before making a single move. The problem is that complexity compounds quickly. 
 
-Brands, however, tend to think differently. Experiences are often refreshed, redesigned or optimised. In doing so, they unintentionally reset meaning rather than allowing it to build. 
+I’ve been working with a procurement start-up navigating this challenge in a vast, messy competitive landscape. The more we tried to account for everything, the harder it became to move.
 
-The issue is not that brands lack physical presence. It is that they often lack a clear point of view on how that presence should develop.
+The breakthrough came when we stopped solving the entire system at once and focused on defining a single directional. The goal was not to be permanently right, but gain enough clarity to test assumptions. 
+
+Once movement started, decisions became more focused, teams regained momentum and strategy evolved through real-world feedback rather than theoretical alignment.
 
 ## A helpful resource
 
-Physical spaces create meaning through accumulation. The role of a brand is not to design individual experiences, but to design how those experiences connect and build over time and places.
-
-A practical way to assess this is to look at two variables: consistency and accumulation.
+The Compass Framework is designed for situations where there are too many variables to solve up front. The goal is to establish a clear enough direction to begin learning from the market vs a perfect strategy.
 
 ![](/assets/newsletter/2026-06-04/framework.png)
-*Compound Meaning Scorecard*
+*The Compass Framework*
 
-The most effective physical spaces combine both consistency and accumulation. They are recognisable across visits and locations, and each interaction reinforces the last. 
+Start by identifying a small number of possible directions. These should not be fully formed strategies, but directional hypotheses based on where you believe value, momentum or opportunity may exist.
 
-This reframes the challenge. The question is no longer whether an experience is well designed in isolation, but whether it contributes to a system that becomes more meaningful with repeated exposure.
+From there, choose one direction to actively explore. As the process moves outward, new information appears through customer behaviour, operational realities, market response and internal execution. 
 
 Five questions to get started:
 
-1. Does your consistency feel distinctive, or just generic?
-2. Would two of your locations feel connected, or like separate brands?
-3. When you redesign a location, do you build on what exists, or start from scratch?
-4. Do customers have a clear reason to come back, beyond convenience?
-5. Is there one thing that is identical in every location?
+1. What are the four most plausible directions for the business?
+2. Which direction can be tested quickly?
+3. What assumptions are currently delaying progress?
+4. What signals would validate or challenge the chosen direction?
+5. Where is the organisation confusing planning with progress?
 
-Without consistency, nothing connects. Without accumulation, nothing builds. The goal for a brand is not simply to deliver a good experience, but to ensure that each experience strengthens what came before it.
+Over time, some directions strengthen while others weaken. Business strategy is not to avoid adjustment, but to create a system that allows teams to learn, refine and redirect before complexity slows momentum.
 
-## A brand is not built in a single place, but is built across many, over time
+## The goal of strategy is not complete certainty, but informed momentum
 
 ## And there's more
 
