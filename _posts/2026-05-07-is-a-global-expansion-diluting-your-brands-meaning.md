@@ -57,10 +57,10 @@ Without consistency, nothing connects. Without accumulation, nothing builds. The
 
 ## And there's more
 
-✏️ Join: [Design week season is kicking off](https://www.fuorisalone.it/en/world-design-events){:target="_blank"} and it's worth seeing if you're in town for any of them.
+✏️ Join: [Webinale Web Week](https://webinale.com/berlin/){:target="_blank"} is coming up in June to address its theme "Web Interaction in the Age of AI."
 
-📚 Read: [Patterns of India](https://www.goodreads.com/book/show/52035217-patterns-of-india){:target="_blank"} is a charming book around the patterns in the culture and everyday life of Rajasthan.
+📚 Read: [Italian Ways: On and Off the Rails from Milan to Palermo](https://www.goodreads.com/book/show/16241147-italian-ways){:target="_blank"} makes sense of the train culture, norms and history.
 
-🎧 Listen: [The tactical playbook for getting 20-40% more comp](https://podcasts.apple.com/us/podcast/lennys-podcast-product-career-growth/id1627920305?i=1000755397535){:target="_blank"} is an informative listen for anyone who doesn't like negotiating.
+🎧 Listen: [The History and Future of Apple](https://podcasts.apple.com/us/podcast/the-next-big-idea/id1482067226?i=1000762366987){:target="_blank"} podcast episode was well timed with the company's announcement.
 
-📍 Visit: [Udaipur, India](https://www.thecommonwanderer.com/blog/places-to-visit-in-udaipur-india){:target="_blank"} seems to be the favourite place of many locals and visitors alike.
+📍 Visit: [Lake Garda](https://fullsuitcase.com/lake-garda-best/){:target="_blank"} between Milan and Venice is known for its more adventure-focused activities.
