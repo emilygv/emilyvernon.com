@@ -57,10 +57,10 @@ Over time, some directions strengthen while others weaken. Business strategy is 
 
 ## And there's more
 
-✏️ Join: [Webinale Web Week](https://webinale.com/berlin/){:target="_blank"} is coming up in June to address its theme "Web Interaction in the Age of AI."
+✏️ Join: [The Forward Festival](https://www.forward-festival.com/frankfurt/overview){:target="_blank"} for creative visionaries and professionals is coming to Frankfurt for the first time in June.
 
-📚 Read: [Italian Ways: On and Off the Rails from Milan to Palermo](https://www.goodreads.com/book/show/16241147-italian-ways){:target="_blank"} makes sense of the train culture, norms and history.
+📚 Read: [A Splendid Exchange: How Trade Shaped the World](https://www.goodreads.com/book/show/2413423.A_Splendid_Exchange?from_search=true&from_srp=true&qid=1CGjoH1xBa&rank=1){:target="_blank"} is a good read if global trade is on your mind from recent events.
 
-🎧 Listen: [The History and Future of Apple](https://podcasts.apple.com/us/podcast/the-next-big-idea/id1482067226?i=1000762366987){:target="_blank"} podcast episode was well timed with the company's announcement.
+🎧 Listen: [We All Are Wayfinders](https://podcasts.apple.com/us/podcast/money-for-the-rest-of-us/id883011006?i=1000767618079){:target="_blank"} podcast episode talks about this uncertainty theme, but in the context of personal investment.
 
-📍 Visit: [Lake Garda](https://fullsuitcase.com/lake-garda-best/){:target="_blank"} between Milan and Venice is known for its more adventure-focused activities.
+📍 Visit: [Bacharach, Germany](https://delveintoeurope.com/bacharach-germany/){:target="_blank"} is a charming, old-school town on the Rhine that also has good access to walks and river cruises.
